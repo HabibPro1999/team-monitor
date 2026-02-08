@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "team-monitor",
+  "version": "1.0.0",
+  "description": "Real-time monitoring dashboard for Claude Code agent teams",
+  "owner": {
+    "name": "HabibPro1999",
+    "github": "https://github.com/HabibPro1999",
+    "email": "elashrmr@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "team-monitor",
+      "description": "Monitor agent activity, messages, and tasks in real-time",
+      "version": "1.0.0",
+      "author": {
+        "name": "HabibPro1999",
+        "github": "https://github.com/HabibPro1999",
+        "email": "elashrmr@gmail.com"
+      },
+      "source": ".",
+      "category": "development"
+    }
+  ]
+}

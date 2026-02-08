@@ -1,0 +1,10 @@
+{
+  "name": "team-monitor",
+  "version": "1.0.0",
+  "description": "Real-time web dashboard for monitoring Claude Code agent teams. Shows tool calls, messages, task state, and agent status with live updates.",
+  "author": {
+    "name": "HabibPro1999",
+    "github": "https://github.com/HabibPro1999",
+    "email": "elashrmr@gmail.com"
+  }
+}
